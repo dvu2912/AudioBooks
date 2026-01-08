@@ -1,0 +1,5 @@
+{
+  "name": "AudioBook Creator",
+  "description": "Ứng dụng chuyển đổi văn bản Ebook thành giọng nói (Audiobook) chất lượng cao sử dụng Gemini AI, hỗ trợ nghe và tải về offline.",
+  "requestFramePermissions": []
+}
